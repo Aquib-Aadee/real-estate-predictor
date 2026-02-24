@@ -1,0 +1,11 @@
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore downloaded data and trained models (these are usually too large for Git)
+data/
+models/
